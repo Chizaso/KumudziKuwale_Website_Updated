@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Solar Charging | Kumudzi Kuwale Limited</title>
+    <meta name="description" content="Solar charging systems for phones, lamps and batteries in Malawi. Shops in Nkhotakota Boma and Kasungu Boma.">
+    <link rel="icon" href="images/logo-kuwale.png">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/kuwale.css">
+    <style>
+        .logo img,footer img{background:#fff !important;padding:6px 12px;border-radius:14px}
+        .thumbs img{cursor:pointer}
+        .thumbs img.active{outline:3px solid #ffcc00;outline-offset:2px}
+        .side .box{border-radius:28px;padding:30px;margin-bottom:20px}
+        .side .box a{display:block;padding:12px 0}
+        .shops{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:28px 0}
+        .shop{background:#111;color:#fff;border-radius:24px;padding:28px}
+        .shop i{color:#ffcc00;font-size:28px}.shop h3{color:#fff}
+        @media(max-width:700px){.shops{grid-template-columns:1fr}}
+    </style></head><body>
+
+<header><div class="nav">
+    <a class="logo" href="index.html"><img src="images/logo-kuwale.png" onerror="this.src='images/logo-kuwale.jpeg'"></a>
+    <nav class="menu" id="menu">
+        <a href="index.html">Home</a><a href="about-us.html">About Us</a>
+        <a href="team.html">Our Team</a><a class="active" href="services.html">Services</a>
+        <a href="projects.html">Projects</a><a href="gallery.html">Gallery</a>
+        <a href="testimonials.html">Testimonials</a><a href="contacts.html">Contact</a></nav>
+    <button id="darkBtn" title="Dark mode">🌙</button>
+    <a class="btn" href="contacts.html">Get A Quote</a>
+    <button class="burger">☰</button></div></header>
+
+<div class="hero" style="--hero:url('images/projects/proj4.jpeg')">
+    <div class="wrap reveal show">
+        <span class="badge">HOME / SERVICES / SOLAR CHARGING</span>
+        <h1>Solar <span>Charging</span></h1>
+        <p>Charge phones, lamps and batteries with clean solar power.</p>
+    </div></div>
+
+<section><div class="wrap"><div class="layout">
+    <aside class="side reveal">
+        <div class="box"><h3>Our Services</h3>
+            <a href="service-single.html">Solar Power Installation →</a>
+            <a href="service-drilling.html">Well Drilling →</a>
+            <a href="services-shop.html">Solar Shop →</a>
+            <a class="active" href="solar-charging.html"><b>Solar Charging →</b></a></div>
+        <div class="box" style="background:#111;color:#fff"><h3 style="color:#fff">Interested in this service?</h3>
+            <p>+265 990 213 006<br>contact@kumudzikuwale.com<br>Mon - Fri: 08:00 - 17:00</p>
+            <a class="btn" href="contacts.html" style="display:block;text-align:center">Get A Quote</a>
+            <a href="https://wa.me/265990213006?text=Hello%20Kumudzi%20Kuwale%2C%20I%20need%20solar%20charging" target="_blank" style="display:block;text-align:center;background:#25D366;color:#fff;padding:13px;border-radius:999px;font-weight:700;margin-top:12px">WhatsApp Us</a></div>
+    </aside>
+
+    <div>
+        <img class="mainimg reveal" id="mainImg" src="images/projects/proj4.jpeg" alt="Solar charging system">
+        <div class="thumbs reveal">
+            <img class="active" src="images/projects/proj4.jpeg" onclick="swap(this)">
+            <img src="images/projects/proj9.jpeg" onclick="swap(this)">
+            <img src="images/projects/proj8.jpeg" onclick="swap(this)">
+            <img src="images/projects/proj29.jpeg" onclick="swap(this)" onerror="this.src='images/projects/proj30.jpeg'">
+        </div>
+
+        <div class="label reveal" style="margin-top:34px">SOLAR CHARGING</div>
+        <h2 class="reveal">Power for everyday needs</h2>
+        <p class="reveal">Our solar charging systems provide lights and cell phone charging for a small family, and larger systems that can power fans, fridges, computers and more for the modern household.</p>
+        <p class="reveal">Visit our shops in Nkhotakota Boma and Kasungu Boma. We teach you how to use the products, help you find the ideal system for your needs, and emphasise security and correct mounting to increase safety and durability.</p>
+        <p class="reveal">All products are tested by ourselves to control capacity and functionality, so you get the power you pay for.</p>
+
+        <div class="shops">
+            <div class="shop reveal"><i class="fa fa-store"></i><h3>Nkhotakota Boma</h3><p>Opposite Farmer's World</p></div>
+            <div class="shop reveal"><i class="fa fa-store"></i><h3>Kasungu Boma</h3><p>Our second solar shop</p></div>
+        </div>
+
+        <div class="features">
+            <div class="feat reveal"><i class="fa fa-mobile-screen"></i><h3>Phone Charging</h3><p>Cell phone charging for families and businesses.</p></div>
+            <div class="feat reveal"><i class="fa fa-lightbulb"></i><h3>Solar Lamps</h3><p>Lights and lamp charging systems.</p></div>
+            <div class="feat reveal"><i class="fa fa-battery-full"></i><h3>Battery Charging</h3><p>Tested batteries, controllers and inverters.</p></div>
+            <div class="feat reveal"><i class="fa fa-house"></i><h3>Home Systems</h3><p>Small to large household charging systems.</p></div>
+            <div class="feat reveal"><i class="fa fa-store"></i><h3>Two Shops</h3><p>Nkhotakota Boma and Kasungu Boma.</p></div>
+            <div class="feat reveal"><i class="fa fa-shield-halved"></i><h3>Safe Mounting</h3><p>Correct mounting for safety and durability.</p></div>
+        </div>
+
+        <p style="margin-top:34px"><a class="btn reveal" href="services-shop.html">Visit Solar Shop →</a>
+            <a class="btn reveal" href="gallery.html" style="background:#111;color:#fff">Gallery</a></p>
+    </div>
+</div></div></section>
+
+<div class="cta reveal"><h2>Need solar charging?</h2>
+    <p>+265 990 213 006 • contact@kumudzikuwale.com</p>
+    <a class="btn" style="background:#111;color:#fff" href="contacts.html">Get A Quote →</a></div>
+
+<footer><div class="wrap"><div class="foot">
+    <div><img src="images/logo-kuwale.png" onerror="this.src='images/logo-kuwale.jpeg'"><p>Your provider of solar power installations and water wells drilling in Malawi.</p></div>
+    <div><h3>Working Hours</h3><p>Monday - Friday<br>08:00 - 17:00</p><h3>Services</h3>
+        <p><a href="service-single.html">Solar Installation</a><br><a href="service-drilling.html">Well Drilling</a><br>
+            <a href="services-shop.html">Solar Shop</a><br><a href="solar-charging.html">Solar Charging</a></p></div>
+    <div><h3>Contact</h3><p>Nkhotakota Boma, Opposite Farmer's World<br>+265 990 213 006<br>contact@kumudzikuwale.com</p></div>
+</div><div class="copy">All Rights Reserved, Kumudzi Kuwale Limited</div></div></footer>
+
+<script src="js/kuwale.js"></script>
+<script>
+    function swap(el){
+        document.getElementById('mainImg').src=el.src;
+        document.querySelectorAll('.thumbs img').forEach(i=>i.classList.remove('active'));
+        el.classList.add('active');
+    }
+</script>
+</body></html>

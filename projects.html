@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Projects | Kumudzi Kuwale Limited</title>
+    <meta name="description" content="Solar and water projects by Kumudzi Kuwale Limited across Malawi, including 80kW Sitolo Village solar farm, Mchinji.">
+    <link rel="icon" href="images/logo-kuwale.png">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/kuwale.css">
+    <style>
+        .logo img,footer img{background:#fff !important;padding:6px 12px;border-radius:14px}
+        .hero{margin:96px 18px 0;border-radius:34px;overflow:hidden;color:#fff !important;padding:90px 0 70px;background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.5)),url('images/projects/proj31.jpeg') center/cover !important}
+        .hero h1{font-size:58px;line-height:1.05;margin:16px 0;color:#fff !important;text-shadow:0 4px 20px rgba(0,0,0,.6)}
+        .hero h1 span{color:#ffcc00 !important}
+        .hero p{color:#eee !important;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+        .hero .badge{display:inline-block;background:rgba(255,204,0,.22);color:#ffcc00;border:1px solid rgba(255,204,0,.5);padding:7px 14px;border-radius:999px;font-weight:700;font-size:14px}
+        .hero-projects{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+        .hero-projects a{position:relative;border-radius:20px;overflow:hidden;height:150px;display:block;border:3px solid rgba(255,204,0,.85)}
+        .hero-projects img{width:100%;height:100%;object-fit:cover;display:block;transition:.35s}
+        .hero-projects a:hover img{transform:scale(1.08)}
+        .hero-projects span{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;color:#fff;font-weight:700;font-size:15px;background:linear-gradient(transparent,rgba(0,0,0,.88))}
+        .filters{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:10px 0 34px}
+        .filters button{border:1px solid #ddd;background:#fff;color:#111;padding:12px 24px;border-radius:999px;font-weight:700;font-family:inherit;font-size:16px;cursor:pointer}
+        body.dark .filters button{background:#1c1c1c;color:#eee;border-color:#333}
+        .filters button.active{background:#ffcc00;color:#111;border-color:#ffcc00}
+        .project.hide{display:none}
+        .project img{width:100%;height:260px;object-fit:cover;display:block}
+        .no-results{display:none;text-align:center;padding:40px;font-size:20px;font-weight:700}
+        @media(max-width:800px){.hero h1{font-size:40px}.hero-projects{grid-template-columns:1fr 1fr}}
+    </style></head><body>
+
+<header><div class="nav">
+    <a class="logo" href="index.html"><img src="images/logo-kuwale.png" onerror="this.src='images/logo-kuwale.jpeg'"></a>
+    <nav class="menu" id="menu">
+        <a href="index.html">Home</a><a href="about-us.html">About Us</a>
+        <a href="team.html">Our Team</a><a href="services.html">Services</a>
+        <a class="active" href="projects.html">Projects</a><a href="gallery.html">Gallery</a>
+        <a href="testimonials.html">Testimonials</a><a href="contacts.html">Contact</a></nav>
+    <button id="darkBtn" title="Dark mode">🌙</button>
+    <a class="btn" href="contacts.html">Get A Quote</a>
+    <button class="burger">☰</button></div></header>
+
+<div class="hero"><div class="wrap">
+    <span class="badge">HOME / PROJECTS</span>
+    <h1>Our <span>Projects</span></h1>
+    <p>Work of Excellence across Malawi.</p>
+    <div class="hero-projects">
+        <a href="projects-single.html?project=sitolo"><img src="images/projects/works1.jpeg" alt="80kW Sitolo Village Solar Farm"><span>80kW Sitolo Village</span></a>
+        <a href="projects-single.html?project=clinic"><img src="images/projects/works2.jpeg" alt="Medical Clinic Solar"><span>Medical Clinic</span></a>
+        <a href="projects-single.html?project=drilling"><img src="images/projects/proj26.jpeg" alt="Well Drilling"><span>Well Drilling</span></a>
+        <a href="projects-single.html?project=panels"><img src="images/projects/proj31.jpeg" alt="Solar Panels"><span>Solar Panels</span></a>
+    </div>
+</div></div>
+
+<section><div class="wrap">
+    <div class="label center reveal">RECENT PROJECTS</div>
+    <h2 class="center reveal">Solar and water projects</h2>
+
+    <div class="filters reveal">
+        <button class="active" data-f="all">Show All</button>
+        <button data-f="commercial">Commercial</button>
+        <button data-f="education">Education</button>
+        <button data-f="government">Government</button>
+        <button data-f="infrastructure">Infrastructure</button>
+        <button data-f="residential">Residential</button>
+        <button data-f="healthcare">Healthcare</button>
+        <button data-f="water">Water</button>
+    </div>
+
+    <div class="grid" id="projectGrid">
+        <article class="project reveal" data-cat="government infrastructure"><img src="images/projects/works1.jpeg"><div class="body"><span class="cat">Government • Mchinji</span><h3>80kW Sitolo Village Solar Farm</h3><p>Whole 80kW system installation, Community Energy Malawi, UNDP and Government of Malawi.</p><a href="projects-single.html?project=sitolo"><b>View Project →</b></a></div></article>
+
+        <article class="project reveal" data-cat="healthcare"><img src="images/projects/works2.jpeg"><div class="body"><span class="cat">Healthcare • Nkhotakota</span><h3>Solar Panel Installation, Medical Clinic</h3><p>Completed solar panel installation at a medical clinic in Nkhotakota, Malawi.</p><a href="projects-single.html?project=clinic"><b>View Project →</b></a></div></article>
+
+        <article class="project reveal" data-cat="water infrastructure"><img src="images/projects/proj26.jpeg"><div class="body"><span class="cat">Water • Drilling</span><h3>Well Drilling</h3><p>Borehole drilling for clean water, commercial and domestic use.</p><a href="projects-single.html?project=drilling"><b>View Project →</b></a></div></article>
+
+        <article class="project reveal" data-cat="government healthcare education"><img src="images/projects/proj9.jpeg"><div class="body"><span class="cat">School • Healthcare</span><h3>Solar Accessories</h3><a href="projects-single.html?project=accessories"><b>View Project →</b></a></div></article>
+
+        <article class="project reveal" data-cat="healthcare"><img src="images/projects/proj29.jpeg" onerror="this.src='images/projects/proj30.jpeg'"><div class="body"><span class="cat">Healthcare</span><h3>Solar Batteries</h3><a href="projects-single.html?project=batteries"><b>View Project →</b></a></div></article>
+
+        <article class="project reveal" data-cat="government infrastructure commercial"><img src="images/projects/proj31.jpeg"><div class="body"><span class="cat">Government</span><h3>Solar Panels</h3><a href="projects-single.html?project=panels"><b>View Project →</b></a></div></article>
+
+        <article class="project reveal" data-cat="infrastructure education"><img src="images/projects/proj4.jpeg"><div class="body"><span class="cat">Infrastructure</span><h3>Solar Charging System</h3><a href="projects-single.html?project=charging"><b>View Project →</b></a></div></article>
+
+        <article class="project reveal" data-cat="infrastructure education"><img src="images/projects/proj2.jpeg" onerror="this.src='images/projects/prof2.jpeg'"><div class="body"><span class="cat">Infrastructure</span><h3>Solar Wiring</h3><a href="projects-single.html?project=wiring"><b>View Project →</b></a></div></article>
+
+        <article class="project reveal" data-cat="residential"><img src="images/projects/proj8.jpeg"><div class="body"><span class="cat">Residential</span><h3>Solar Lights</h3><a href="projects-single.html?project=lights"><b>View Project →</b></a></div></article>
+
+        <article class="project reveal" data-cat="commercial infrastructure"><img src="images/projects/proj30.jpeg"><div class="body"><span class="cat">Commercial</span><h3>Solar Power Inverter Installation</h3><a href="projects-single.html?project=inverter"><b>View Project →</b></a></div></article>
+    </div>
+    <p class="no-results" id="noResults">No projects in this category yet.</p>
+
+    <p style="text-align:center;margin-top:36px"><a class="btn reveal" href="gallery.html">See Pictures & Videos →</a></p>
+</div></section>
+
+<div class="highlight reveal" style="margin:0 18px;text-align:center">
+    <b>120+</b>
+    <p>Total Projects across Malawi</p>
+    <a class="btn" href="contacts.html">Start Your Project →</a>
+</div>
+
+<div class="cta reveal"><h2>Need solar or clean water?</h2>
+    <p>+265 990 213 006 • contact@kumudzikuwale.com</p>
+    <a class="btn" style="background:#111;color:#fff" href="contacts.html">Get A Quote →</a></div>
+
+<footer><div class="wrap"><div class="foot">
+    <div><img src="images/logo-kuwale.png" onerror="this.src='images/logo-kuwale.jpeg'"><p>Your provider of solar power installations and water wells drilling in Malawi.</p></div>
+    <div><h3>Working Hours</h3><p>Monday - Friday<br>08:00 - 17:00</p><h3>Services</h3>
+        <p><a href="service-single.html">Solar Installation</a><br><a href="service-drilling.html">Well Drilling</a><br>
+            <a href="services-shop.html">Solar Shop</a><br><a href="solar-charging.html">Solar Charging</a></p></div>
+    <div><h3>Contact</h3><p>Nkhotakota Boma, Opposite Farmer's World<br>+265 990 213 006<br>contact@kumudzikuwale.com</p></div>
+</div><div class="copy">All Rights Reserved, Kumudzi Kuwale Limited</div></div></footer>
+
+<script src="js/kuwale.js"></script>
+<script>
+    const projects=[...document.querySelectorAll('.project')];
+    document.querySelectorAll('.filters button').forEach(btn=>{
+        btn.onclick=()=>{
+            document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));
+            btn.classList.add('active');
+            const f=btn.dataset.f;let count=0;
+            projects.forEach(p=>{
+                const show=f==='all'||p.dataset.cat.split(' ').includes(f);
+                p.classList.toggle('hide',!show);
+                if(show){count++;p.classList.add('show')}
+            });
+            document.getElementById('noResults').style.display=count?'none':'block';
+        };
+    });
+</script>
+</body></html>

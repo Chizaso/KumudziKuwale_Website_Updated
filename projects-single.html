@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Project | Kumudzi Kuwale Limited</title>
+    <link rel="icon" href="images/logo-kuwale.png">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/kuwale.css">
+    <style>
+        .logo img,footer img{background:#fff !important;padding:6px 12px;border-radius:14px}
+        .thumbs img{cursor:pointer}
+        .thumbs img.active{outline:3px solid #ffcc00;outline-offset:2px}
+        .side .box{border-radius:28px;padding:32px;position:sticky;top:110px}
+        .side .box h3{color:#fff;font-size:28px;margin-top:0}
+        .side .box p{border-bottom:1px solid #2b2b2b;padding-bottom:14px}
+        .share{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
+        .share a{width:48px;height:48px;border-radius:50%;background:#111;color:#ffcc00;display:grid;place-items:center;font-size:19px}
+        body.dark .share a{background:#ffcc00;color:#111}
+        @media(max-width:900px){.layout{grid-template-columns:1fr !important}.side .box{position:static}}
+    </style></head><body>
+
+<header><div class="nav">
+    <a class="logo" href="index.html"><img src="images/logo-kuwale.png" onerror="this.src='images/logo-kuwale.jpeg'"></a>
+    <nav class="menu" id="menu">
+        <a href="index.html">Home</a><a href="about-us.html">About Us</a>
+        <a href="team.html">Our Team</a><a href="services.html">Services</a>
+        <a class="active" href="projects.html">Projects</a><a href="gallery.html">Gallery</a>
+        <a href="testimonials.html">Testimonials</a><a href="contacts.html">Contact</a></nav>
+    <button id="darkBtn" title="Dark mode">🌙</button>
+    <a class="btn" href="contacts.html">Get A Quote</a>
+    <button class="burger">☰</button></div></header>
+
+<div class="hero" id="hero" style="--hero:url('images/projects/works2.jpeg')">
+    <div class="wrap reveal show">
+        <span class="badge">HOME / PROJECTS / <span id="badgeCat">HEALTHCARE</span></span>
+        <h1 id="projTitle">Solar Panel Installation, <span>Medical Clinic</span></h1>
+        <p id="projSub">Completed in Nkhotakota, Malawi.</p>
+    </div></div>
+
+<section><div class="wrap">
+    <div class="layout" style="grid-template-columns:1fr 340px">
+        <div>
+            <img class="mainimg reveal" id="mainImg" src="images/projects/works2.jpeg" alt="Project photo">
+            <div class="thumbs reveal" id="thumbs"></div>
+
+            <div class="label reveal" style="margin-top:38px">PROJECT DESCRIPTION</div>
+            <h2 class="reveal" id="descTitle">Reliable solar power for healthcare</h2>
+            <p class="reveal" id="desc1"></p>
+            <p class="reveal">Kumudzi Kuwale Limited provides solar power installations for homes, schools, healthcare facilities, government and commercial clients across Malawi, together with well drilling, solar shop and solar charging services.</p>
+
+            <div class="share reveal">
+                <a id="shareWa" target="_blank" aria-label="Share on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                <a id="shareFb" target="_blank" aria-label="Share on Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="gallery.html" aria-label="Gallery"><i class="fa fa-images"></i></a>
+            </div>
+            <p style="margin-top:28px"><a class="btn reveal" href="projects.html">← All Projects</a></p>
+        </div>
+
+        <aside class="side reveal">
+            <div class="box" style="background:#111;color:#fff">
+                <h3>Project Details</h3>
+                <p><b style="color:#ffcc00">LOCATION</b><br><span id="dLocation">Nkhotakota, Malawi</span></p>
+                <p><b style="color:#ffcc00">CATEGORY</b><br><span id="dCategory">Healthcare</span></p>
+                <p><b style="color:#ffcc00">SERVICE</b><br><span id="dService">Solar Power Installation</span></p>
+                <p><b style="color:#ffcc00">STATUS</b><br>Completed</p>
+                <p style="border:0"><b style="color:#ffcc00">CONTACT</b><br>+265 990 213 006<br>contact@kumudzikuwale.com</p>
+                <a class="btn" href="contacts.html" style="display:block;text-align:center">Start a Similar Project</a>
+            </div>
+        </aside>
+    </div>
+
+    <div style="margin-top:70px">
+        <div class="label reveal">MORE WORK</div>
+        <h2 class="reveal">Related projects</h2>
+        <div class="grid">
+            <div class="card reveal"><img src="images/projects/works1.jpeg"><div><span class="cat">Government • Mchinji</span><h3>80kW Sitolo Village Solar Farm</h3><a href="projects-single.html?project=sitolo"><b>View Project →</b></a></div></div>
+            <div class="card reveal"><img src="images/projects/proj26.jpeg"><div><span class="cat">Water • Drilling</span><h3>Well Drilling</h3><a href="projects-single.html?project=drilling"><b>View Project →</b></a></div></div>
+            <div class="card reveal"><img src="images/projects/proj8.jpeg"><div><span class="cat">Residential</span><h3>Solar Lights</h3><a href="projects-single.html?project=lights"><b>View Project →</b></a></div></div>
+        </div></div>
+</div></section>
+
+<div class="cta reveal"><h2>Have a project in mind?</h2>
+    <p>+265 990 213 006 • contact@kumudzikuwale.com</p>
+    <a class="btn" style="background:#111;color:#fff" href="contacts.html">Get A Quote →</a></div>
+
+<footer><div class="wrap"><div class="foot">
+    <div><img src="images/logo-kuwale.png" onerror="this.src='images/logo-kuwale.jpeg'"><p>Your provider of solar power installations and water wells drilling in Malawi.</p></div>
+    <div><h3>Working Hours</h3><p>Monday - Friday<br>08:00 - 17:00</p><h3>Services</h3>
+        <p><a href="service-single.html">Solar Installation</a><br><a href="service-drilling.html">Well Drilling</a><br>
+            <a href="services-shop.html">Solar Shop</a><br><a href="solar-charging.html">Solar Charging</a></p></div>
+    <div><h3>Contact</h3><p>Nkhotakota Boma, Opposite Farmer's World<br>+265 990 213 006<br>contact@kumudzikuwale.com</p></div>
+</div><div class="copy">All Rights Reserved, Kumudzi Kuwale Limited</div></div></footer>
+
+<script src="js/kuwale.js"></script>
+<script>
+    const PROJECTS={
+        clinic:{title:'Solar Panel Installation, <span>Medical Clinic</span>',plain:'Solar Panel Installation, Medical Clinic',sub:'Completed in Nkhotakota, Malawi.',location:'Nkhotakota, Malawi',category:'Healthcare',service:'Solar Power Installation',descTitle:'Reliable solar power for healthcare',desc:'We completed a solar panel installation at a medical clinic in Nkhotakota, Malawi, giving the facility reliable power for lighting, equipment and patient care.',img:'images/projects/works2.jpeg',thumbs:['works2.jpeg','proj31.jpeg','proj30.jpeg','proj29.jpeg']},
+        sitolo:{title:'80kW Sitolo Village <span>Solar Farm</span>',plain:'80kW Sitolo Village Solar Farm',sub:'Sitolo Village, Mchinji District.',location:'Sitolo Village, Mchinji',category:'Government',service:'Solar Power Installation',descTitle:'Our biggest installation so far',desc:'Whole 80kW solar power system at Sitolo Village solar farm, Mchinji District, implemented by Community Energy Malawi, UNDP and Government of Malawi.',img:'images/projects/works1.jpeg',thumbs:['works1.jpeg','proj31.jpeg','proj30.jpeg','proj8.jpeg']},
+        drilling:{title:'Well <span>Drilling</span>',plain:'Well Drilling',sub:'Clean water boreholes across Malawi.',location:'Across Malawi',category:'Water',service:'Well Drilling',descTitle:'Clean water for communities',desc:'Borehole drilling for commercial and domestic use, with geophysical surveys, water quality tests and solar-powered pumps.',img:'images/projects/proj26.jpeg',thumbs:['proj26.jpeg','proj31.jpeg','works2.jpeg','proj4.jpeg']},
+        accessories:{title:'Solar <span>Accessories</span>',plain:'Solar Accessories',sub:'Tested products for schools and healthcare.',location:'Nkhotakota & Kasungu',category:'School • Healthcare',service:'Solar Shop',descTitle:'Quality tested accessories',desc:'Solar panels, batteries, controllers, inverters, TVs, fans, irons and lamps from our shops in Nkhotakota Boma and Kasungu Boma.',img:'images/projects/proj9.jpeg',thumbs:['proj9.jpeg','proj31.jpeg','proj8.jpeg','proj4.jpeg']},
+        batteries:{title:'Solar <span>Batteries</span>',plain:'Solar Batteries',sub:'Reliable storage for healthcare facilities.',location:'Malawi',category:'Healthcare',service:'Solar Installation',descTitle:'Power when you need it',desc:'Battery systems that store solar power for night use and backup during outages.',img:'images/projects/proj29.jpeg',thumbs:['proj29.jpeg','proj30.jpeg','works2.jpeg','proj31.jpeg']},
+        panels:{title:'Solar <span>Panels</span>',plain:'Solar Panels',sub:'Government and commercial installations.',location:'Malawi',category:'Government',service:'Solar Installation',descTitle:'Clean power from the sun',desc:'Supply and installation of tested solar panels for institutions, businesses and homes.',img:'images/projects/proj31.jpeg',thumbs:['proj31.jpeg','works1.jpeg','works2.jpeg','proj30.jpeg']},
+        charging:{title:'Solar Charging <span>System</span>',plain:'Solar Charging System',sub:'Charging phones, lamps and batteries.',location:'Malawi',category:'Infrastructure',service:'Solar Charging',descTitle:'Charging for everyone',desc:'Solar charging systems and services for communities, schools and businesses.',img:'images/projects/proj4.jpeg',thumbs:['proj4.jpeg','proj9.jpeg','proj8.jpeg','proj31.jpeg']},
+        wiring:{title:'Solar <span>Wiring</span>',plain:'Solar Wiring',sub:'Safe, professional wiring and installation.',location:'Malawi',category:'Infrastructure',service:'Solar Installation',descTitle:'Professional installation',desc:'Safe wiring, controllers and protection by our locally trained technicians.',img:'images/projects/proj2.jpeg',thumbs:['proj2.jpeg','proj30.jpeg','proj31.jpeg','works2.jpeg']},
+        lights:{title:'Solar <span>Lights</span>',plain:'Solar Lights',sub:'Lighting homes across Malawi.',location:'Malawi',category:'Residential',service:'Solar Installation',descTitle:'Light for every home',desc:'Solar lighting systems for homes and villages, from small family systems to larger installations.',img:'images/projects/proj8.jpeg',thumbs:['proj8.jpeg','proj9.jpeg','proj4.jpeg','proj31.jpeg']},
+        inverter:{title:'Solar Power <span>Inverter Installation</span>',plain:'Solar Power Inverter Installation',sub:'Commercial backup and hybrid systems.',location:'Malawi',category:'Commercial',service:'Solar Installation',descTitle:'Backup power for business',desc:'Inverter installation for backup, off-grid and hybrid systems for enterprises, lodges and institutions.',img:'images/projects/proj30.jpeg',thumbs:['proj30.jpeg','proj31.jpeg','works2.jpeg','proj29.jpeg']}
+    };
+    const slug=new URLSearchParams(location.search).get('project')||'clinic';
+    const p=PROJECTS[slug]||PROJECTS.clinic;
+    document.title=p.plain+' | Kumudzi Kuwale Limited';
+    document.getElementById('hero').style.setProperty('--hero',`url('${p.img}')`);
+    document.getElementById('badgeCat').textContent=p.category.toUpperCase();
+    document.getElementById('projTitle').innerHTML=p.title;
+    document.getElementById('projSub').textContent=p.sub;
+    document.getElementById('mainImg').src=p.img;
+    document.getElementById('descTitle').textContent=p.descTitle;
+    document.getElementById('desc1').textContent=p.desc;
+    document.getElementById('dLocation').textContent=p.location;
+    document.getElementById('dCategory').textContent=p.category;
+    document.getElementById('dService').textContent=p.service;
+    document.getElementById('thumbs').innerHTML=p.thumbs.map((t,i)=>
+        `<img src="images/projects/${t}" class="${i===0?'active':''}" onclick="swap(this)" onerror="this.remove()">`).join('');
+    function swap(el){
+        document.getElementById('mainImg').src=el.src;
+        document.querySelectorAll('.thumbs img').forEach(i=>i.classList.remove('active'));
+        el.classList.add('active');
+    }
+    document.getElementById('shareWa').href='https://wa.me/?text='+encodeURIComponent(p.plain+' - Kumudzi Kuwale '+location.href);
+    document.getElementById('shareFb').href='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href);
+</script>
+</body></html>

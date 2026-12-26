@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Gallery | Kumudzi Kuwale Limited</title>
+    <meta name="description" content="Pictures and videos of solar installations, well drilling and community projects by Kumudzi Kuwale Limited in Malawi.">
+    <link rel="icon" href="images/logo-kuwale.png">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/kuwale.css">
+    <style>
+        .logo img,footer img{background:#fff !important;padding:6px 12px;border-radius:14px}
+        .hero{margin:96px 18px 0;border-radius:34px;overflow:hidden;color:#fff !important;padding:100px 0 110px;background:linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.35)),url('images/projects/works1.jpeg') center/cover !important}
+        .hero h1{font-size:58px;line-height:1.05;margin:16px 0;color:#fff !important;text-shadow:0 4px 20px rgba(0,0,0,.6)}
+        .hero h1 span{color:#ffcc00 !important}
+        .hero p{color:#eee !important;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+        .hero .badge{display:inline-block;background:rgba(255,204,0,.22);color:#ffcc00;border:1px solid rgba(255,204,0,.5);padding:7px 14px;border-radius:999px;font-weight:700;font-size:14px}
+        .filters{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:10px 0 34px}
+        .filters button{border:1px solid #ddd;background:#fff;color:#111;padding:12px 26px;border-radius:999px;font-weight:700;font-family:inherit;font-size:16px;cursor:pointer}
+        body.dark .filters button{background:#1c1c1c;color:#eee;border-color:#333}
+        .filters button.active{background:#ffcc00;color:#111;border-color:#ffcc00}
+        .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
+        .g-item{position:relative;border-radius:26px;overflow:hidden;height:280px;cursor:pointer;background:#111}
+        .g-item img{width:100%;height:100%;object-fit:cover;display:block;transition:.4s}
+        .g-item:hover img{transform:scale(1.07)}
+        .g-item .cap{position:absolute;left:0;right:0;bottom:0;padding:38px 20px 16px;color:#fff;font-weight:700;background:linear-gradient(transparent,rgba(0,0,0,.85))}
+        .g-item .play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;background:#ffcc00;color:#111;display:grid;place-items:center;font-size:26px}
+        .g-item.hide{display:none}
+        .lightbox{position:fixed !important;inset:0 !important;width:100vw;height:100vh;background:rgba(0,0,0,.94);z-index:9999;display:none !important;align-items:center;justify-content:center;padding:20px}
+        .lightbox.open{display:flex !important}
+        .lb-box{position:relative;width:min(1000px,94vw);text-align:center}
+        .lb-box img,.lb-box video{width:100%;max-height:82vh;object-fit:contain;border-radius:24px;background:#000;display:block}
+        .lb-cap{color:#fff;font-weight:700;margin-top:14px;font-size:19px}
+        .lb-close{position:absolute;top:-16px;right:-16px;width:48px;height:48px;border:0;border-radius:50%;background:#ffcc00;color:#111;font-size:20px;font-weight:700;cursor:pointer;z-index:2}
+        .lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:50px;height:50px;border:0;border-radius:50%;background:rgba(255,255,255,.92);font-size:20px;cursor:pointer;z-index:2}
+        .lb-prev{left:-18px}.lb-next{right:-18px}
+        @media(max-width:700px){.hero h1{font-size:40px}.lb-close{top:10px;right:10px}.lb-prev{left:8px}.lb-next{right:8px}.gallery{grid-template-columns:1fr}}
+    </style></head><body>
+
+<header><div class="nav">
+    <a class="logo" href="index.html"><img src="images/logo-kuwale.png" onerror="this.src='images/logo-kuwale.jpeg'"></a>
+    <nav class="menu" id="menu">
+        <a href="index.html">Home</a><a href="about-us.html">About Us</a>
+        <a href="team.html">Our Team</a><a href="services.html">Services</a>
+        <a href="projects.html">Projects</a><a class="active" href="gallery.html">Gallery</a>
+        <a href="testimonials.html">Testimonials</a><a href="contacts.html">Contact</a></nav>
+    <button id="darkBtn">🌙</button><a class="btn" href="contacts.html">Get A Quote</a>
+    <button class="burger">☰</button></div></header>
+
+<div class="hero"><div class="wrap">
+    <span class="badge">HOME / GALLERY</span>
+    <h1>Our <span>Gallery</span></h1>
+    <p>Pictures and videos of our work across Malawi.</p>
+</div></div>
+
+<section><div class="wrap">
+    <div class="label center reveal">PICTURES & VIDEOS</div>
+    <h2 class="center reveal">Work in Pictures</h2>
+
+    <div class="filters reveal">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="photo">📷 Photos</button>
+        <button data-filter="video">▶ Videos</button>
+        <button data-filter="solar">Solar</button>
+        <button data-filter="water">Water / Drilling</button>
+    </div>
+
+    <div class="gallery" id="gallery">
+        <div class="g-item reveal" data-type="video" data-cat="solar" data-src="videos/project.mp4" data-title="Our Project Video">
+            <img src="images/projects/works1.jpeg"><span class="play"><i class="fa fa-play"></i></span><div class="cap">▶ Our Project Video</div></div>
+
+        <div class="g-item reveal" data-type="video" data-cat="water" data-src="videos/drilling.mp4" data-title="Well Drilling">
+            <img src="images/projects/proj26.jpeg"><span class="play"><i class="fa fa-play"></i></span><div class="cap">▶ Well Drilling</div></div>
+
+        <div class="g-item reveal" data-type="photo" data-cat="solar" data-src="images/projects/works1.jpeg" data-title="80kW Sitolo Village Solar Farm"><img src="images/projects/works1.jpeg"><div class="cap">80kW Sitolo Village Solar Farm</div></div>
+        <div class="g-item reveal" data-type="photo" data-cat="solar" data-src="images/projects/works2.jpeg" data-title="Solar Installation, Medical Clinic"><img src="images/projects/works2.jpeg"><div class="cap">Solar Installation, Medical Clinic</div></div>
+        <div class="g-item reveal" data-type="photo" data-cat="solar" data-src="images/projects/proj30.jpeg" data-title="Solar Power Installation"><img src="images/projects/proj30.jpeg"><div class="cap">Solar Power Installation</div></div>
+        <div class="g-item reveal" data-type="photo" data-cat="solar" data-src="images/projects/proj31.jpeg" data-title="Solar Panels"><img src="images/projects/proj31.jpeg"><div class="cap">Solar Panels</div></div>
+        <div class="g-item reveal" data-type="photo" data-cat="water" data-src="images/projects/proj26.jpeg" data-title="Well Drilling"><img src="images/projects/proj26.jpeg"><div class="cap">Well Drilling</div></div>
+        <div class="g-item reveal" data-type="photo" data-cat="solar" data-src="images/projects/proj9.jpeg" data-title="Solar Shop"><img src="images/projects/proj9.jpeg"><div class="cap">Solar Shop</div></div>
+        <div class="g-item reveal" data-type="photo" data-cat="solar" data-src="images/projects/proj4.jpeg" data-title="Solar Charging"><img src="images/projects/proj4.jpeg"><div class="cap">Solar Charging</div></div>
+        <div class="g-item reveal" data-type="photo" data-cat="solar" data-src="images/projects/proj8.jpeg" data-title="Solar Lights"><img src="images/projects/proj8.jpeg"><div class="cap">Solar Lights</div></div>
+        <div class="g-item reveal" data-type="photo" data-cat="solar" data-src="images/projects/proj1.jpeg" data-title="Solar Project"><img src="images/projects/proj1.jpeg" onerror="this.closest('.g-item').remove()"><div class="cap">Solar Project</div></div>
+        <div class="g-item reveal" data-type="photo" data-cat="solar" data-src="images/projects/proj2.jpeg" data-title="Solar Project"><img src="images/projects/proj2.jpeg" onerror="this.closest('.g-item').remove()"><div class="cap">Solar Project</div></div>
+        <div class="g-item reveal" data-type="photo" data-cat="water" data-src="images/projects/proj3.jpeg" data-title="Water Project"><img src="images/projects/proj3.jpeg" onerror="this.closest('.g-item').remove()"><div class="cap">Water Project</div></div>
+        <div class="g-item reveal" data-type="photo" data-cat="solar" data-src="images/projects/proj5.jpeg" data-title="Solar Project"><img src="images/projects/proj5.jpeg" onerror="this.closest('.g-item').remove()"><div class="cap">Solar Project</div></div>
+        <div class="g-item reveal" data-type="photo" data-cat="solar" data-src="images/projects/proj6.jpeg" data-title="Solar Project"><img src="images/projects/proj6.jpeg" onerror="this.closest('.g-item').remove()"><div class="cap">Solar Project</div></div>
+        <div class="g-item reveal" data-type="photo" data-cat="water" data-src="images/projects/proj7.jpeg" data-title="Water Project"><img src="images/projects/proj7.jpeg" onerror="this.closest('.g-item').remove()"><div class="cap">Water Project</div></div>
+        <div class="g-item reveal" data-type="photo" data-cat="solar" data-src="images/projects/proj10.jpeg" data-title="Solar Project"><img src="images/projects/proj10.jpeg" onerror="this.closest('.g-item').remove()"><div class="cap">Solar Project</div></div>
+        <div class="g-item reveal" data-type="photo" data-cat="solar" data-src="images/projects/proj15.jpeg" data-title="Solar Project"><img src="images/projects/proj15.jpeg" onerror="this.closest('.g-item').remove()"><div class="cap">Solar Project</div></div>
+        <div class="g-item reveal" data-type="photo" data-cat="water" data-src="images/projects/proj20.jpeg" data-title="Water Project"><img src="images/projects/proj20.jpeg" onerror="this.closest('.g-item').remove()"><div class="cap">Water Project</div></div>
+        <div class="g-item reveal" data-type="photo" data-cat="solar" data-src="images/projects/proj25.jpeg" data-title="Solar Project"><img src="images/projects/proj25.jpeg" onerror="this.closest('.g-item').remove()"><div class="cap">Solar Project</div></div>
+    </div>
+</div></section>
+
+<div class="cta reveal"><h2>Need solar or clean water?</h2>
+    <p>+265 990 213 006 • contact@kumudzikuwale.com</p>
+    <a class="btn" style="background:#111;color:#fff" href="contacts.html">Get A Quote →</a></div>
+
+<footer><div class="wrap"><div class="foot">
+    <div><img src="images/logo-kuwale.png" onerror="this.src='images/logo-kuwale.jpeg'"><p>Your provider of solar power installations and water wells drilling in Malawi.</p></div>
+    <div><h3>Working Hours</h3><p>Monday - Friday<br>08:00 - 17:00</p><h3>Services</h3>
+        <p><a href="service-single.html">Solar Installation</a><br><a href="service-drilling.html">Well Drilling</a><br>
+            <a href="services-shop.html">Solar Shop</a><br><a href="solar-charging.html">Solar Charging</a></p></div>
+    <div><h3>Contact</h3><p>Nkhotakota Boma, Opposite Farmer's World<br>+265 990 213 006<br>contact@kumudzikuwale.com</p></div>
+</div><div class="copy">All Rights Reserved, Kumudzi Kuwale Limited</div></div></footer>
+
+<div class="lightbox" id="lightbox">
+    <div class="lb-box">
+        <button class="lb-close" id="lbClose">✕</button>
+        <button class="lb-nav lb-prev" id="lbPrev">❮</button>
+        <button class="lb-nav lb-next" id="lbNext">❯</button>
+        <div id="lbMedia"></div>
+        <div class="lb-cap" id="lbCap"></div>
+    </div></div>
+
+<script src="js/kuwale.js"></script>
+<script>
+    const items=[...document.querySelectorAll('.g-item')];
+    let visible=items,cur=0;
+    document.querySelectorAll('.filters button').forEach(btn=>{
+        btn.onclick=()=>{
+            document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));
+            btn.classList.add('active');
+            const f=btn.dataset.filter;
+            items.forEach(it=>{
+                const show=f==='all'||it.dataset.type===f||it.dataset.cat===f;
+                it.classList.toggle('hide',!show);
+            });
+            visible=items.filter(it=>!it.classList.contains('hide'));
+        };
+    });
+    const lb=document.getElementById('lightbox'),media=document.getElementById('lbMedia'),cap=document.getElementById('lbCap');
+    function openItem(i){
+        cur=i;const it=visible[cur];
+        media.innerHTML=it.dataset.type==='video'
+            ?`<video controls autoplay playsinline src="${it.dataset.src}"></video>`
+            :`<img src="${it.dataset.src}" alt="${it.dataset.title}">`;
+        cap.textContent=it.dataset.title;
+        lb.classList.add('open');
+    }
+    items.forEach(it=>it.onclick=()=>{visible=items.filter(x=>!x.classList.contains('hide'));openItem(visible.indexOf(it))});
+    function closeLb(){lb.classList.remove('open');media.innerHTML=''}
+    document.getElementById('lbClose').onclick=closeLb;
+    document.getElementById('lbPrev').onclick=e=>{e.stopPropagation();openItem((cur-1+visible.length)%visible.length)};
+    document.getElementById('lbNext').onclick=e=>{e.stopPropagation();openItem((cur+1)%visible.length)};
+    lb.onclick=e=>{if(e.target===lb)closeLb()};
+    document.addEventListener('keydown',e=>{
+        if(!lb.classList.contains('open'))return;
+        if(e.key==='Escape')closeLb();
+        if(e.key==='ArrowLeft')openItem((cur-1+visible.length)%visible.length);
+        if(e.key==='ArrowRight')openItem((cur+1)%visible.length);
+    });
+</script>
+</body></html>
